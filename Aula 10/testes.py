@@ -6,3 +6,10 @@ else:
     print("carro velho")
 
 print("--fim--")
+
+#agora para simplificar
+
+# tempo=int(input("Quantos anos tem o seu carro?"))
+# print("carro novo" if tempo<=3 else "carro velho")
+# print("--fim--")
+
